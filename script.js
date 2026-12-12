@@ -1,4 +1,4 @@
-const SONGS_URL = 'https://raw.githubusercontent.com/tototofu123/music-shuffler/main/data/songs.json';
+const SONGS_URL = 'https://raw.githubusercontent.com/tototofu123/shufflerip/main/data/songs.json';
     const GENRES = ["Hip-hop", "R&B", "Indie Rock", "Indie Folk", "Pop", "Electronic", "Psych Pop", "Alt Rock", "Classic Rock", "Jazz", "Classical", "Lo-fi", "Soul", "Blues", "Country", "Metal", "Latin", "Afrobeats", "K-pop", "Reggae", "Synth Pop", "Punk", "Disco", "Gospel", "Ambient", "Indie Pop"];
     const TYPES = ["Original", "Remix", "Acoustic", "Lo-fi", "Classical"];
 
