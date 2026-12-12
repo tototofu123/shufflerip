@@ -1,4 +1,4 @@
-# 🎵 Music Shuffler
+# 🎵 ShuffleRip
 
 A smart, web-based music discovery and randomization tool designed to help you explore your playlist with precision. Filter by genre, mood, or song type and find the perfect track for any moment.
 
@@ -20,7 +20,7 @@ A smart, web-based music discovery and randomization tool designed to help you e
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/tototofu123/music-shuffler.git
+   git clone https://github.com/tototofu123/shufflerip.git
    ```
 2. Open `index.html` in your browser.
 
