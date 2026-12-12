@@ -54,3 +54,7 @@ Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduatin
 - Portfolio: https://tototofu.com
 - Portfolio: https://lai.codes
 - Projects hub: https://tototofu123.github.io/
+
+## URL to MP3 / MP4 converter
+
+Paste a direct media file URL on the live page, choose MP3 or MP4, convert in the browser, then download. Direct media URLs only, the source must allow browser access (CORS), max 300 MB. YouTube, Instagram and TikTok page links cannot be converted in the browser. MP3 encoding runs at 192 kbps on-device, direct MP4 links download as-is, other video files remux or re-encode with ffmpeg.wasm loaded only when needed.
