@@ -60,9 +60,27 @@
 
   <div class="pool-info" id="poolInfo"></div>
 
+  <section class="converter" aria-label="URL to MP3 MP4 converter">
+    <h2>URL to MP3 / MP4</h2>
+    <p>Paste a direct media file URL, choose MP3 or MP4, convert in your browser, then download. Direct media URLs only, the source must allow browser access (CORS), max 300 MB. YouTube, Instagram and TikTok page links cannot be converted here.</p>
+    <label for="converterUrl">Media URL</label>
+    <input type="url" id="converterUrl" placeholder="https://example.com/song.mp4" autocomplete="off">
+    <div class="converter-formats" role="radiogroup" aria-label="Output format">
+      <label><input type="radio" name="converterFormat" value="mp3" checked> MP3</label>
+      <label><input type="radio" name="converterFormat" value="mp4"> MP4</label>
+    </div>
+    <div class="converter-actions">
+      <button type="button" id="converterBtn">Convert</button>
+      <button type="button" id="converterCancel" style="display:none">Cancel</button>
+    </div>
+    <p id="converterStatus" role="status" aria-live="polite"></p>
+    <div id="converterDownload"></div>
+  </section>
+
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.2/sql-wasm.js"></script>
   <script src="script.js"></script>
+  <script src="converter.js"></script>
 <script src="https://pub-c0c79e0aa41a4ab3b2471f33a653b969.r2.dev/promo.js"></script>
 <footer><a href="https://tototofu123.github.io/">Hub</a> | <a href="https://tototofu.com/">tototofu.com</a> | <a href="https://lai.codes/">lai.codes</a> | <a href="https://tototofu.com/certificates">Certificates</a> | <a href="https://tototofu.eu.cc/">Perihel daily</a> | <a href="https://laimanto.eu.cc/">LinkedIn status</a> | <a href="https://totolai.eu.cc/">Recent commits</a> | <a href="https://tototofu123.github.io/music-shuffler/">Music Shuffler demo</a> | <a href="https://tototofu123.github.io/mini-projects/">Mini Projects demo</a> | <a href="https://tototofu123.github.io/privacy.html">Privacy</a></footer>
 </body>
