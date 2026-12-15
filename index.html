@@ -5,13 +5,63 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2839127654634803" crossorigin="anonymous"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShuffleRip</title>
+  <title>ShuffleRip | Playlist shuffler and media converter</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"
     rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="add_songs/shuffle.svg">
   <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Shuffle a music playlist by genre and song type, open the pick on YouTube, or convert a direct media URL to MP3 or MP4 in your browser.">
+  <link rel="canonical" href="https://tototofu123.github.io/shufflerip/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Man To Lai projects">
+  <meta property="og:title" content="ShuffleRip">
+  <meta property="og:description" content="A playlist shuffler with genre and type filters, plus an in-browser converter for direct media URLs.">
+  <meta property="og:url" content="https://tototofu123.github.io/shufflerip/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ShuffleRip",
+    "url": "https://tototofu123.github.io/shufflerip/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web browser",
+    "description": "ShuffleRip picks songs from a playlist database using genre and type filters, and converts direct media URLs to MP3 or MP4 in the browser.",
+    "author": {
+      "@type": "Person",
+      "name": "Man To Lai",
+      "url": "https://tototofu123.github.io/man-to-lai/"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Man To Lai projects",
+      "url": "https://tototofu123.github.io/"
+    },
+    "featureList": [
+      "Playlist shuffling",
+      "Genre filters",
+      "Song type filters",
+      "YouTube playback links",
+      "Direct media URL conversion to MP3 or MP4"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "HKD"
+    }
+  }
+  </script>
+  <style>
+    .site-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin: -1.5rem 0 2rem; }
+    .site-nav a, .about-tool a, footer a { color: #ffb74d; }
+    .about-tool { max-width: 720px; margin: 3rem auto 0; line-height: 1.65; }
+    .about-tool h2 { margin: 1.75rem 0 .65rem; font-size: 1.35rem; }
+    .about-tool p, .about-tool li { margin-bottom: .65rem; }
+    .about-tool ol, .about-tool ul { padding-left: 1.35rem; }
+    footer { max-width: 720px; margin: 2.5rem auto 0; line-height: 1.6; }
+  </style>
   <meta name="theme-color" content="#f7f5f0" id="themeMeta">
 </head>
 
@@ -28,6 +78,12 @@
       </svg>
     </button>
   </header>
+
+  <nav class="site-nav" aria-label="Site">
+    <a href="https://tototofu123.github.io/">Projects hub</a>
+    <a href="https://tototofu123.github.io/man-to-lai/">Man To Lai profile</a>
+    <a href="https://github.com/tototofu123/shufflerip">Source code</a>
+  </nav>
 
   <div class="section">
     <div class="section-label">Genre</div>
@@ -78,11 +134,29 @@
   </section>
 
 
+  <section class="about-tool" aria-labelledby="about-shufflerip">
+    <h2 id="about-shufflerip">About ShuffleRip</h2>
+    <p>ShuffleRip is a small music page for rediscovering songs in a playlist instead of hearing the same few tracks again. It loads a song database, lets you narrow the pool by genre and song type, then picks a track from what is left. The result can be opened on YouTube, and recent picks stay on the page so the session feels like a short listening list rather than one isolated result.</p>
+    <h2>How to use the shuffler</h2>
+    <ol>
+      <li>Wait for the database status to finish loading.</li>
+      <li>Choose one or more genre filters, or leave Genre set to All.</li>
+      <li>Choose a song type, such as an original, remix, or acoustic version, or leave Type set to All.</li>
+      <li>Press Shuffle. If the filtered pool is empty, remove a filter and try again.</li>
+      <li>Use the YouTube button when it appears to play the selected song.</li>
+    </ol>
+    <p>The filters depend on the metadata stored for each song, so a track with incomplete genre or type data may not appear in every filtered pool. Playback also depends on the linked YouTube video still being available.</p>
+    <h2>Converter limits and privacy</h2>
+    <p>The converter below the shuffler accepts a direct media file URL and produces an MP3 or MP4 download. It does not accept ordinary YouTube, Instagram, or TikTok page links. The source host must allow browser access through CORS, and files are limited to 300 MB. MP3 output is encoded at 192 kbps in the browser. A direct MP4 can download as it is, while other video files may be remuxed or re-encoded with ffmpeg.wasm, which loads only when needed.</p>
+    <p>Conversion runs in your browser rather than on a ShuffleRip server. Your browser still has to request the source file from its host, and it may load converter libraries from a content delivery network. The shuffler also stores your theme choice in local storage. There is no ShuffleRip account or sign-in.</p>
+    <p>ShuffleRip was built by <a href="https://tototofu123.github.io/man-to-lai/">Man To Lai</a>. More public work is listed on the <a href="https://tototofu123.github.io/">projects hub</a>, and the code is available in the <a href="https://github.com/tototofu123/shufflerip">shufflerip repository</a>. Page updated 15 December 2026.</p>
+  </section>
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.2/sql-wasm.js"></script>
   <script src="script.js"></script>
   <script src="converter.js"></script>
 <script src="https://pub-c0c79e0aa41a4ab3b2471f33a653b969.r2.dev/promo.js"></script>
-<footer><a href="https://tototofu123.github.io/">Hub</a> | <a href="https://tototofu.com/">tototofu.com</a> | <a href="https://lai.codes/">lai.codes</a> | <a href="https://tototofu.com/certificates">Certificates</a> | <a href="https://tototofu.eu.cc/">Perihel daily</a> | <a href="https://laimanto.eu.cc/">LinkedIn status</a> | <a href="https://totolai.eu.cc/">Recent commits</a> | <a href="https://tototofu123.github.io/shufflerip/">ShuffleRip demo</a> | <a href="https://tototofu123.github.io/mini-projects/">Mini Projects demo</a> | <a href="https://tototofu123.github.io/privacy.html">Privacy</a></footer>
+<footer><a href="https://tototofu123.github.io/">Hub</a> | <a href="https://tototofu123.github.io/man-to-lai/">Profile</a> | <a href="https://tototofu.com/">tototofu.com</a> | <a href="https://lai.codes/">lai.codes</a> | <a href="https://tototofu.com/certificates">Certificates</a> | <a href="https://tototofu.eu.cc/">Perihel daily</a> | <a href="https://laimanto.eu.cc/">LinkedIn status</a> | <a href="https://totolai.eu.cc/">Recent commits</a> | <a href="https://tototofu123.github.io/shufflerip/">ShuffleRip demo</a> | <a href="https://tototofu123.github.io/mini-projects/">Mini Projects demo</a> | <a href="https://tototofu123.github.io/privacy.html">Privacy</a></footer>
 </body>
 
 </html>
